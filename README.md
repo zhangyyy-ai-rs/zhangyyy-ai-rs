@@ -1,7 +1,7 @@
 # Yao Zhang · 张耀
 
 <p align="justify">
-I'm a master's student in Surveying Engineering at Wuhan University and an intern at Baidu. I work on remote sensing foundation models and multimodal reasoning.
+I am a master’s student at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing at Wuhan University, specializing in Surveying and Mapping Engineering. My research focuses on multimodal large models and foundation models for remote sensing. I am currently interning at Baidu as an engineer for large model evaluation and annotation.
 </p>
 
 
